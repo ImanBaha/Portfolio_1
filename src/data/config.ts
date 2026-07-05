@@ -1,12 +1,12 @@
 const config = {
-  title: "I'm Huzaif | Full-Stack Developer",
+  title: "I'm Iman Baha | Full-Stack Developer",
   description: {
-    long: "Explore the portfolio of Huzaif, a full-stack developer and creative technologist specializing in interactive web experiences, 3D animations, and innovative projects. Discover my latest work, including Coding Ducks, The Booking Desk, Ghostchat, and more. Let's build something amazing together!",
+    long: "Explore the portfolio of Iman Baha, a full-stack developer and creative technologist specializing in interactive web experiences, 3D animations, and innovative projects. Discover my latest work and let's build something amazing together!",
     short:
-      "Discover the portfolio of Huzaif, a full-stack developer creating interactive web experiences and innovative projects.",
+      "Discover the portfolio of Iman Baha, a full-stack developer creating interactive web experiences and innovative projects.",
   },
   keywords: [
-    "Huzaif",
+    "Iman Baha",
     "portfolio",
     "full-stack developer",
     "creative technologist",
@@ -21,16 +21,16 @@ const config = {
     "Spline",
     "Framer Motion",
   ],
-  author: "Huzaif Ahmed",
-  email: "dev.huzaif@gmail.com",
+  author: "Iman Baha",
+  email: "imanbaha@gmail.com",
   site: "https://imhuzaifportfolio.vercel.app",
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
   },
   social: {
-    github: "https://github.com/huzaifahmedz",
-    linkedin: "https://www.linkedin.com/in/huzaifahmedz",
+    github: "https://github.com/ImanBaha",
+    linkedin: "https://www.linkedin.com/in/mhdnuriman-baha",
     twitter: "https://twitter.com/huzaifahmedz",
     instagram: "https://instagram.com/huzaifahmedz",
   },
